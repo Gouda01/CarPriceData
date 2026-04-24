@@ -2,7 +2,7 @@
 "Beyond R-Squared: A statistically rigorous car price model using VIF and AICc to eliminate multicollinearity and optimize prediction."
 # 🚗 Car Price Analytics: Advanced Feature Engineering & Variable Selection
 
-[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-blue.svg)]https://www.kaggle.com/code/gouda010/optimizing-car-valuation-vif-stepwise-aicc-app
+[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-blue.svg)](https://www.kaggle.com/code/gouda010/optimizing-car-valuation-vif-stepwise-aicc-app)
 
 ## 📖 Overview
 While predicting car prices is a common task in data science, the real challenge lies in achieving **Model Parsimony**—balancing accuracy with simplicity. This project demonstrates a rigorous statistical approach to transition from a "kitchen-sink" regression to an optimized, high-precision predictive model.
